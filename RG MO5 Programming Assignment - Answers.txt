@@ -1,0 +1,7 @@
+Raidan George
+MO5 Programming Assignment - Answers.txt
+
+The test results show what the expected outcome is along the
+actual outcome. Executing tests gives you a chance to break up the
+code into more manageble sections and to isolate errors. Importing the
+unittest module to is a great tool for running tests and debugging code. 
